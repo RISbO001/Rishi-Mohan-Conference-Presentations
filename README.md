@@ -8,6 +8,21 @@ This repository serves as an archive for my research papers and conference prese
 
 **Paper:** *Continuous Architecture Drift Detection Using Graph Neural Networks and Runtime Intelligence*
 
+**Published in:** [2026 11th International Conference on Communication and Electronics Systems (ICCES)](https://ieeexplore.ieee.org/xpl/conhome/11760712/proceeding)
+
+- **Conference dates:** 14-16 October 2026
+- **Conference location:** Coimbatore, India
+- **Publisher:** IEEE
+- **Date added to IEEE Xplore:** 13 November 2026
+- **DOI:** [10.1109/ICCES70397.2026.11762523](https://doi.org/10.1109/ICCES70397.2026.11762523)
+- **IEEE Xplore record:** [Continuous Architecture Drift Detection using Graph Neural Networks and Runtime Intelligence](https://ieeexplore.ieee.org/abstract/document/11762523)
+
+#### ISBN Information
+
+- Electronic ISBN: `979-8-3195-1769-2`
+- DVD ISBN: `979-8-3195-1768-5`
+- Print on Demand (PoD) ISBN: `979-8-3195-1770-8`
+
 #### Repository Contents
 
 | Resource | File |
